@@ -1,0 +1,20 @@
+{
+  "name": "screen-owner",
+  "version": "1.0.0",
+  "description": "Read-only check before the Agent touches the screen: prints one JSON verdict (act, wait or unknown) and the display to use.",
+  "author": {
+    "name": "Kevin Rajan",
+    "url": "https://github.com/kvnloo"
+  },
+  "taku": {
+    "capabilities": [
+      "shell-script",
+      "read-only display state check (displays and the app on display 0)"
+    ],
+    "permissions": [
+      "authorized-adb-shell-or-on-device-shell"
+    ]
+  },
+  "package": "packages/screen-owner-1.0.0.zip",
+  "sha256": "ade40473ec90a2b7ee5a707057f886b8912f334cb0f111cad5dadc10c1c3f040"
+}
