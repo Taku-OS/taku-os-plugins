@@ -1,0 +1,19 @@
+{
+  "name": "z0live-voice",
+  "version": "1.0.0",
+  "description": "Control and inspect the standalone z0live always-on floating-orb voice assistant (status, start/mute/end, default assistant switching, and live Orbitals orb config).",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "z0live Voice Assistant",
+    "shortDescription": "Control z0live voice calls, assistant role, and floating orb style"
+  },
+  "taku": {
+    "capabilities": [
+      "shell-script",
+      "android-intent"
+    ],
+    "permissions": [
+      "android-shell"
+    ]
+  }
+}
