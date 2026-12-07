@@ -1,0 +1,19 @@
+{
+  "name": "orbitals-visualizer",
+  "version": "1.0.0",
+  "description": "Bridge Taku OS agent tasks into @kvnloo/orbitals (AODL Orchestration Elements topologies, Blackboard lane JSON, and floating orb appearance config).",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Orbitals Agent Visualizer",
+    "shortDescription": "Map agent lanes to Orbitals Blackboard JSON and configure floating orbs"
+  },
+  "taku": {
+    "capabilities": [
+      "shell-script",
+      "android-intent"
+    ],
+    "permissions": [
+      "android-shell"
+    ]
+  }
+}
