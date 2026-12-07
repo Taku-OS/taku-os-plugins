@@ -1,0 +1,16 @@
+{
+  "name": "elements-workspace",
+  "version": "1.0.0",
+  "description": "Integrate the Elements mobile workspace (kvnloo/elements) with Taku OS: detect installed builds, launch safely on a background agent display without stealing Display 0, and sync orb config to z0live.",
+  "taku": {
+    "capabilities": [
+      "shell-script",
+      "android-intent"
+    ],
+    "permissions": [
+      "android-shell"
+    ]
+  },
+  "package": "packages/elements-workspace-1.0.0.zip",
+  "sha256": "1f6ace6222c1b77e2dda038665098fdfe47eb48be2d0ef2d30f10916a9d08f83"
+}
